@@ -1,15 +1,16 @@
 <nav class="navbar navbar-expand-sm navbar-light bg-light fixed-top mb-5 shadow-sm">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        <a class="navbar-brand" href="{{ '/' | relative_url }}"><strong><span class="lang-en">{{ site.data.profile.navbar_name }}</span><span class="lang-zh" lang="zh-CN">{{ site.data.profile.secondary_name }}</span></strong></a>
         <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fas fa-map"></i> Menu
+            <i class="fas fa-map"></i> <span class="lang-en">Menu</span><span class="lang-zh" lang="zh-CN">菜单</span>
         </button>
 
         <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ml-auto">
+            <ul class="navbar-nav ml-auto align-items-sm-center">
+                <li class="nav-item"><button class="nav-link language-switch" type="button" id="language-switch" aria-label="Switch language" title="切换中文 / Switch to English"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h12M9 2v3M5 5c1 5 4 8 8 10M13 5c-1 5-5 9-10 12M13 21l4.5-11L22 21M15 17h5"/></svg><span class="sr-only">切换语言 / Switch language</span></button></li>
                 {% for item in site.data.navigation.pages %}
                 <li class="nav-item {% if item.name == page.navbar_title %}active{% endif %}">
-                    <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.name }}</a>
+                    <a class="nav-link" href="{{ item.url | relative_url }}">{% include widgets/bilingual.html en=item.name zh=item.name_zh %}</a>
                 </li>
                 {% endfor %}
             </ul>

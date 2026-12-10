@@ -5,12 +5,18 @@ email: ljliu1025@163.com
 github: ljliu1025
 linkedin: luojie-liu-1b8170454
 short_bio_text_justify: false
-short_bio: "<p>\n  Hi, I am Luojie Liu, an undergraduate student in Information Management and Information Systems at the\
-  \ School of Business Administration, Northeastern University, China.\n  My academic work focuses on cooperation, complex\
-  \ systems and quantitative decision-making.\n</p>\n<p>\n  My research interests include <strong>evolutionary game theory</strong>,\
-  \ <strong>complex networks</strong>, <strong>operations research</strong>, <strong>data analytics</strong>, and the <strong>platform\
-  \ economy</strong>.\n</p>\n<p>\n  I'm always happy to connect and discuss possible collaborations. Please don't hesitate\
-  \ to contact me if you're interested in related topics.\n</p>"
+short_bio: '<p>Hi, I am Luojie Liu, an undergraduate student in Information Management and Information Systems at the School
+  of Business Administration, Northeastern University, China. My academic work focuses on cooperation, complex systems and
+  quantitative decision-making. Through my research, I explore how individual interactions, network structures and incentive
+  mechanisms shape collective outcomes. I have also worked on game-theoretic models of logistics platforms and data-driven
+  projects involving forecasting and mathematical modeling. I am particularly interested in connecting mathematical insights
+  with practical management problems.</p>
+
+  <p>My research interests include <strong>evolutionary game theory</strong>, <strong>complex networks</strong>, <strong>operations
+  research</strong>, <strong>data analytics</strong>, and the <strong>platform economy</strong>.</p>
+
+  <p class="bio-closing">I''m always happy to connect and discuss possible collaborations. Please don''t hesitate to contact
+  me if you''re interested in related topics.</p>'
 portrait_url: /assets/images/photos/Luojie.jpg
 portfolio_url: https://ljliu1025.github.io/
 education:
@@ -19,65 +25,53 @@ education:
   position: 'B.Mgt. · Information Management and Information Systems · GPA: 4.0/5.0 · Rank: 3/55'
   date: Sep. 2023 – Jun. 2027
   dept: School of Business Administration
+  name_zh: 东北大学
+  position_zh: 管理学学士 · 信息管理与信息系统 · GPA：4.0/5.0 · 排名：3/55
+  dept_zh: 工商管理学院
+  date_zh: 2023年9月 – 2027年6月
 - name: University of Chinese Academy of Sciences
   logo: /assets/images/photos/education-2.png
   position: M.Eng. · Management Science and Engineering (Planned)
   date: Sep. 2027 – Jun. 2030
+  name_zh: 中国科学院大学
+  position_zh: 工学硕士 · 管理科学与工程（计划）
+  dept_zh: ''
+  date_zh: 2027年9月 – 2030年6月
 - name: Aalborg University
   logo: /assets/images/photos/education-3.png
   position: Management Science and Engineering (Planned)
   date: Sep. 2027 – Jun. 2030
+  name_zh: 奥尔堡大学
+  position_zh: 管理科学与工程（计划）
+  dept_zh: ''
+  date_zh: 2027年9月 – 2030年6月
 experience:
 - name: CYL Central Committee
   position: Content operations
   dept: Editorial writing and review
   date: 2026.03 onward
-- name: Qisheng Yude Education
-  position: Product operations
-  dept: Product content and operational data
-  date: 2025.09–12
+  name_zh: 共青团中央
+  position_zh: 内容运营
+  dept_zh: 编辑撰写与审核
+  date_zh: 2026年3月至今
 - name: Meituan
   position: Campus marketing
   dept: Built a 500-member community
   date: 2025.08 onward
+  name_zh: 美团
+  position_zh: 校园营销
+  dept_zh: 建立500人社群
+  date_zh: 2025年8月至今
 - name: Gaodun Education
   position: Marketing intern
   dept: Social media operations
   date: 2025.07–08
-- name: NEU Youth New Media Center
-  position: Chair
-  dept: Led a 150-person team
-  date: 2025.07–2026.06
-awards:
-- name: National Gold Award — China International College Students’ Innovation Competition (2025)
-  date: '2025.10'
-- name: National First Prize — 5th MathorCup Mathematical Application Challenge — Big Data Challenge
-  date: '2025.01'
-- name: National First Prize — 13th China TRIZ Cup College Students’ Innovation Method Competition
-  date: '2025.08'
-- name: National Second Prize — 14th Asia and Pacific Mathematical Contest in Modeling (APMCM)
-  date: '2024.12'
-- name: Outstanding Student Cadre — 2026 May Fourth honors · One of five students university-wide
-  date: ''
-- name: President’s Medal Nomination — 11th edition · Sole nominee from the school; 36 university-wide across degree levels
-  date: ''
-- name: Top Ten New Media Editors — 2024–2025 · One of ten students university-wide
-  date: ''
-- name: Outstanding Student Scholarship — Three awards in total · Second-class scholarship certificate, 2023–2024
-  date: ''
-- name: CCTV Dragon Boat Festival Special — 2025 · Choral recording participation
-  date: ''
-- name: Poetry and Prose Recitation Competition — 2024 · First Prize
-  date: ''
-- name: National Excellence Award — 2024 · Jiqing volunteer teaching team
-  date: ''
-- name: Campus Top Ten Singers — 2025 · Champion (as recorded in CV)
-  date: ''
-- name: Centenary Volunteer Service — Volunteer certificate
-  date: ''
-- name: Market Analysis Researcher — 2024 · Level I certification
-  date: ''
-- name: Youth New Media Center Director — Letter of appointment
-  date: ''
-- name: Outstanding Journalist — Northeastern University
-  date: ''
+  name_zh: 高顿教育
+  position_zh: 市场实习生
+  dept_zh: 社交媒体运营
+  date_zh: 2025年7月 – 8月
+short_bio_zh: '<p>你好，我是刘罗杰，目前就读于中国东北大学工商管理学院信息管理与信息系统专业。我的学术研究主要关注合作行为、复杂系统与定量决策。我希望通过研究探索个体交互、网络结构和激励机制如何影响群体行为。我也参与了物流平台的博弈论研究，以及涉及预测与数学建模的数据分析项目。我尤其关注如何将数学模型的洞见应用于实际管理问题。</p>
+
+  <p>我的研究兴趣包括<strong>演化博弈论</strong>、<strong>复杂网络</strong>、<strong>运筹学</strong>、<strong>数据分析</strong>和<strong>平台经济</strong>。</p>
+
+  <p class="bio-closing">我很乐意与大家交流并探讨潜在的科研合作。如果你对相关研究方向感兴趣，欢迎与我联系。</p>'

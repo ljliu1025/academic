@@ -25,17 +25,18 @@ $(function () {
 
     $('[data-toggle="tooltip"]').tooltip()
 
-    var $grid = $('.grid').masonry({
+    var $grid = $('.grid');
+    if ($grid.length && $.fn.masonry) $grid.masonry({
         "percentPosition": true,
         "itemSelector": ".grid-item",
         "columnWidth": ".grid-sizer"
     });
     // layout Masonry after each image loads
-    $grid.imagesLoaded().progress(function () {
+    if ($grid.length && $.fn.imagesLoaded && $.fn.masonry) $grid.imagesLoaded().progress(function () {
         $grid.masonry('layout');
     });
 
-    $(".lazy").on("load", function () {
+    if ($grid.length && $.fn.masonry) $(".lazy").on("load", function () {
         $grid.masonry('layout');
     });
 
@@ -52,7 +53,7 @@ $(function () {
     $(document).on('click', '.abstract-toggle', function () {
         var $abstract = $(this).prev('.publication-abstract');
         var expanded = $abstract.toggleClass('expanded').hasClass('expanded');
-        $(this).text(expanded ? 'Show less' : 'Read more');
+        $(this).html(expanded ? '<span class="lang-en">Show less</span><span class="lang-zh" lang="zh-CN">收起摘要</span>' : '<span class="lang-en">Read more</span><span class="lang-zh" lang="zh-CN">展开摘要</span>');
     });
 
     updateAbstractToggles();

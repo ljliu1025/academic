@@ -20,5 +20,7 @@ authors:
 links:
   paper: https://doi.org/10.1016/j.amc.2026.130152
   BibTeX: /assets/bib/research4.bib
+title_zh: 社会学习与集体决策的协同动力学：适度社会压力提高集体表现
+abstract_zh: 利用平均场分析与空间蒙特卡洛模拟研究学习策略和集体决策的协同演化。当收益成本比超过临界值时，适度社会压力能够协调行为，使社会学习者获得更高的长期决策准确率。
+cover_credit_zh: 图 4 · Applied Mathematics and Computation, 529, 130152 · © 2026, 原权利人
 ---
-

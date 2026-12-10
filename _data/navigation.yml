@@ -1,9 +1,13 @@
 pages:
 - name: Home
   url: /
+  name_zh: 首页
 - name: Publications
   url: /publications.html
+  name_zh: 科研论文
 - name: Projects
   url: /showcase.html
-- name: Blogs
-  url: /blogs/
+  name_zh: 项目
+- name: Honors
+  url: /honors/
+  name_zh: 荣誉奖项

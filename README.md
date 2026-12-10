@@ -23,3 +23,11 @@ Install Ruby and Bundler, run `bundle install`, then `bundle exec jekyll serve`.
 Enable GitHub Pages in the `academic` repository, using `main` and `/ (root)` as the source. See `DEPLOY.md`.
 
 No original template owner's profile, papers, photos, blog posts, research data, PDF files, or custom domain configuration are included. Figure attribution from the personal portfolio is retained; verify permission to reuse publication images before publishing. Full-text papers, CV, Google Scholar and ORCID links are not included unless confirmed. Future degree entries are marked Planned.
+
+## V1.2
+- Original academic-homepage visual template retained.
+- Local English/Chinese toggle, remembered between pages.
+- Honors moved to a separate home card and a dedicated /honors/ page; /blogs/ redirects to Honors.
+- Project cards use normal responsive grid flow, avoiding overlaps when details expand.
+- Browser title and portrait favicon updated.
+- Publication author names, journal names, DOI and BibTeX remain in their canonical forms.

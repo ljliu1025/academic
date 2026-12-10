@@ -1,0 +1,15 @@
+---
+layout: default
+title: Honors
+navbar_title: Honors
+permalink: /honors/
+---
+<div class="row"><div class="col-12 col-lg-10">
+<h2 class="pt-4"><span class="lang-en">Honors &amp; Awards</span><span class="lang-zh" lang="zh-CN">荣誉奖项</span></h2>
+{% for item in site.data.honors %}
+<div class="my-3 p-4 bg-white shadow-sm rounded-xl">
+<h5 class="mb-1">{% include widgets/bilingual.html en=item.title zh=item.title_zh %}</h5>
+{% if item.date != '' %}<p class="text-muted mb-2 small"><i class="far fa-calendar-alt"></i> {{ item.date }}</p>{% endif %}
+<p class="mb-0">{% include widgets/bilingual.html en=item.detail zh=item.detail_zh %}</p>
+</div>
+{% endfor %}</div></div>

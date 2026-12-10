@@ -1,0 +1,15 @@
+
+html:not([lang="zh-CN"]) .lang-zh, html[lang="zh-CN"] .lang-en {display:none!important}
+html[lang="zh-CN"] body {font-family:"Lato","Microsoft YaHei","PingFang SC",sans-serif}
+.language-switch {border:0;background:transparent;cursor:pointer;display:flex;align-items:center}
+.language-switch:focus-visible {outline:2px solid #007bff;outline-offset:2px;border-radius:4px}
+.honor-row {display:flex;gap:1rem;justify-content:space-between;align-items:baseline}
+.project-grid {align-items:flex-start}
+.project-grid-item {min-width:0}
+.project-grid-item .card {overflow-wrap:anywhere}
+.bio-closing {clear:both}
+@media(max-width:575.98px){.honor-row{display:block}.honor-row .text-muted{margin-top:.2rem}}
+
+.project-grid .project-grid-item {position:relative;left:auto;top:auto}
+.project-grid-item details {display:block}
+.project-grid-item summary {cursor:pointer}

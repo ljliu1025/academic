@@ -2,22 +2,22 @@
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <div class="card-body p-4">
-                <div class="row" data-masonry='{"percentPosition": true }'>
+                <div class="row">
                     {% if site.data.profile.education or site.data.profile.academic_services %}
                     <div class="col-md-6">
                         {% if site.data.profile.education %}
                         <div class="mx-2 my-1">
-                            <h6>Education</h6>
+                            <h6><span class="lang-en">Education</span><span class="lang-zh" lang="zh-CN">教育背景</span></h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.education %}
                                 <li class="media mb-1">
-                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">{% endif %}
+                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.name | escape }}" style="width: 18px;" class="mr-1 mt-1">{% endif %}
                                     <div class="media-body">
-                                        <div>{{ item.name }}</div>
-                                        <div class="small">{{ item.dept }}</div>
+                                        <div>{% include widgets/bilingual.html en=item.name zh=item.name_zh %}</div>
+                                        <div class="small">{% include widgets/bilingual.html en=item.dept zh=item.dept_zh %}</div>
                                         <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
-                                            <div class="mt-auto ml-auto text-right pl-2"><em>{{ item.date }}</em></div>
+                                            <div>{% include widgets/bilingual.html en=item.position zh=item.position_zh %}</div>
+                                            <div class="mt-auto ml-auto text-right pl-2"><em>{% include widgets/bilingual.html en=item.date zh=item.date_zh %}</em></div>
                                         </div>
                                     </div>
                                 </li>
@@ -27,13 +27,13 @@
                         {% endif %}
                         {% if site.data.profile.academic_services %}
                         <div class="mx-2 my-1">
-                            <h6>Academic Services</h6>
+                            <h6><span class="lang-en">Academic Services</span><span class="lang-zh" lang="zh-CN">学术服务</span></h6>
                             <ul class="list small pl-3 mb-1">
                                 {% for item in site.data.profile.academic_services %}
                                 <li>
                                     <div class="d-flex">
-                                        <div>{{ item.name }}</div>
-                                        <div class="ml-auto mt-auto no-break"><em>{{ item.date }}</em></div>
+                                        <div>{% include widgets/bilingual.html en=item.name zh=item.name_zh %}</div>
+                                        <div class="ml-auto mt-auto no-break"><em>{% include widgets/bilingual.html en=item.date zh=item.date_zh %}</em></div>
                                     </div>
                                 </li>
                                 {% endfor %}
@@ -43,37 +43,22 @@
                     </div>
                     {% endif %}
 
-                    {% if site.data.profile.experience or site.data.profile.awards %}
+                    {% if site.data.profile.experience %}
                     <div class="col-md-6">
                         {% if site.data.profile.experience %}
                         <div class="mx-2 my-1">
-                            <h6>Experience</h6>
+                            <h6><span class="lang-en">Experience</span><span class="lang-zh" lang="zh-CN">实习与实践经历</span></h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.experience %}
                                 <li class="media mb-1">
-                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">{% endif %}
+                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.name | escape }}" style="width: 18px;" class="mr-1 mt-1">{% endif %}
                                     <div class="media-body">
-                                        <div>{{ item.name }}</div>
-                                        <div class="small">{{ item.dept }}</div>
+                                        <div>{% include widgets/bilingual.html en=item.name zh=item.name_zh %}</div>
+                                        <div class="small">{% include widgets/bilingual.html en=item.dept zh=item.dept_zh %}</div>
                                         <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
-                                            <div class="mt-auto ml-auto text-right pl-2"><em>{{ item.date }}</em></div>
+                                            <div>{% include widgets/bilingual.html en=item.position zh=item.position_zh %}</div>
+                                            <div class="mt-auto ml-auto text-right pl-2"><em>{% include widgets/bilingual.html en=item.date zh=item.date_zh %}</em></div>
                                         </div>
-                                    </div>
-                                </li>
-                                {% endfor %}
-                            </ul>
-                        </div>
-                        {% endif %}
-                        {% if site.data.profile.awards %}
-                        <div class="mx-2 my-1">
-                            <h6>Honors & Awards</h6>
-                            <ul class="list small pl-3 mb-1">
-                                {% for item in site.data.profile.awards %}
-                                <li>
-                                    <div class="d-flex">
-                                        <div>{{ item.name }}</div>
-                                        <div class="ml-auto mt-auto no-break"><em>{{ item.date }}</em></div>
                                     </div>
                                 </li>
                                 {% endfor %}

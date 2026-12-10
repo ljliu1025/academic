@@ -1,0 +1,11 @@
+
+<div class="my-3 bg-white shadow-sm rounded-xl">
+<h6 class="p-3 mb-0 border-bottom border-gray"><i class="fas fa-award"></i> <span class="lang-en">Honors &amp; Awards</span><span class="lang-zh" lang="zh-CN">荣誉奖项</span> <a class="float-right" href="{{ '/honors/' | relative_url }}"><span class="lang-en">View all »</span><span class="lang-zh" lang="zh-CN">查看全部 »</span></a></h6>
+<div class="px-3 pb-1">
+{% for item in site.data.honors %}
+<div class="honor-row py-2 {% unless forloop.first %}border-top border-gray{% endunless %}">
+<div><strong>{% include widgets/bilingual.html en=item.title zh=item.title_zh %}</strong> — {% include widgets/bilingual.html en=item.detail zh=item.detail_zh %}</div>
+{% if item.date != '' %}<div class="text-muted small text-nowrap">{{ item.date }}</div>{% endif %}
+</div>
+{% endfor %}
+</div></div>

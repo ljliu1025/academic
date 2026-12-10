@@ -18,5 +18,7 @@ authors:
 links:
   paper: https://doi.org/10.3390/su18157562
   BibTeX: /assets/bib/research2.bib
+title_zh: 末端配送中的智能快递柜：平台经济视角下城市物流的博弈论分析
+abstract_zh: 构建四种斯塔克尔伯格博弈模型，比较上门配送、第三方快递柜、广告支持型快递柜和自建平台。平台配送有望提高需求和盈利能力，广告可进一步提升利润并降低费用。平台所有权决策取决于成本、便利性、网络外部性等因素。
+cover_credit_zh: 图 2 · Sustainability, 18, 7562 · CC BY 4.0
 ---
-
