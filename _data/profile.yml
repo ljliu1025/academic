@@ -1,0 +1,83 @@
+primary_name: Luojie Liu
+secondary_name: 刘罗杰
+navbar_name: Luojie Liu
+email: ljliu1025@163.com
+github: ljliu1025
+linkedin: luojie-liu-1b8170454
+short_bio_text_justify: false
+short_bio: "<p>\n  Hi, I am Luojie Liu, an undergraduate student in Information Management and Information Systems at the\
+  \ School of Business Administration, Northeastern University, China.\n  My academic work focuses on cooperation, complex\
+  \ systems and quantitative decision-making.\n</p>\n<p>\n  My research interests include <strong>evolutionary game theory</strong>,\
+  \ <strong>complex networks</strong>, <strong>operations research</strong>, <strong>data analytics</strong>, and the <strong>platform\
+  \ economy</strong>.\n</p>\n<p>\n  I'm always happy to connect and discuss possible collaborations. Please don't hesitate\
+  \ to contact me if you're interested in related topics.\n</p>"
+portrait_url: /assets/images/photos/Luojie.jpg
+portfolio_url: https://ljliu1025.github.io/
+education:
+- name: Northeastern University, China
+  logo: /assets/images/photos/education-1.png
+  position: 'B.Mgt. · Information Management and Information Systems · GPA: 4.0/5.0 · Rank: 3/55'
+  date: Sep. 2023 – Jun. 2027
+  dept: School of Business Administration
+- name: University of Chinese Academy of Sciences
+  logo: /assets/images/photos/education-2.png
+  position: M.Eng. · Management Science and Engineering (Planned)
+  date: Sep. 2027 – Jun. 2030
+- name: Aalborg University
+  logo: /assets/images/photos/education-3.png
+  position: Management Science and Engineering (Planned)
+  date: Sep. 2027 – Jun. 2030
+experience:
+- name: CYL Central Committee
+  position: Content operations
+  dept: Editorial writing and review
+  date: 2026.03 onward
+- name: Qisheng Yude Education
+  position: Product operations
+  dept: Product content and operational data
+  date: 2025.09–12
+- name: Meituan
+  position: Campus marketing
+  dept: Built a 500-member community
+  date: 2025.08 onward
+- name: Gaodun Education
+  position: Marketing intern
+  dept: Social media operations
+  date: 2025.07–08
+- name: NEU Youth New Media Center
+  position: Chair
+  dept: Led a 150-person team
+  date: 2025.07–2026.06
+awards:
+- name: National Gold Award — China International College Students’ Innovation Competition (2025)
+  date: '2025.10'
+- name: National First Prize — 5th MathorCup Mathematical Application Challenge — Big Data Challenge
+  date: '2025.01'
+- name: National First Prize — 13th China TRIZ Cup College Students’ Innovation Method Competition
+  date: '2025.08'
+- name: National Second Prize — 14th Asia and Pacific Mathematical Contest in Modeling (APMCM)
+  date: '2024.12'
+- name: Outstanding Student Cadre — 2026 May Fourth honors · One of five students university-wide
+  date: ''
+- name: President’s Medal Nomination — 11th edition · Sole nominee from the school; 36 university-wide across degree levels
+  date: ''
+- name: Top Ten New Media Editors — 2024–2025 · One of ten students university-wide
+  date: ''
+- name: Outstanding Student Scholarship — Three awards in total · Second-class scholarship certificate, 2023–2024
+  date: ''
+- name: CCTV Dragon Boat Festival Special — 2025 · Choral recording participation
+  date: ''
+- name: Poetry and Prose Recitation Competition — 2024 · First Prize
+  date: ''
+- name: National Excellence Award — 2024 · Jiqing volunteer teaching team
+  date: ''
+- name: Campus Top Ten Singers — 2025 · Champion (as recorded in CV)
+  date: ''
+- name: Centenary Volunteer Service — Volunteer certificate
+  date: ''
+- name: Market Analysis Researcher — 2024 · Level I certification
+  date: ''
+- name: Youth New Media Center Director — Letter of appointment
+  date: ''
+- name: Outstanding Journalist — Northeastern University
+  date: ''

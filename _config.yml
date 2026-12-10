@@ -1,0 +1,21 @@
+baseurl: /academic
+markdown: kramdown
+collections:
+  publications:
+    output: false
+  news:
+    output: false
+  showcase:
+    output: false
+  blogs:
+    output: true
+    permalink: /blogs/:name/
+url: https://ljliu1025.github.io
+title: Luojie Liu - Academic Homepage
+exclude:
+- Gemfile
+- Gemfile.lock
+- README.md
+- DEPLOY.md
+- LICENSE
+- scripts
